@@ -1,0 +1,483 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Nền tổng thể */
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  padding: 30px;
+}
+
+/* Tiêu đề */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #444;
+}
+
+/* Thanh điều hướng */
+nav {
+  background: #e78f8f;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  display: inline-block;
+  margin: 0 15px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+    color:#fff;
+  background: #2e7d32;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+  h1 {
+    font-size: 22px;
+  }
+}
+
+/* Bảng danh sách */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+table th,
+table td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+table th {
+  background-color: #eca0a0;
+  color: #fff;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+table tr:nth-child(even) {
+  background-color: #f8f9fc;
+}
+
+table tr:hover {
+  background-color: #eef3ff;
+}
+
+.renew-approve-btn {
+    background-color: #4CAF50; /* xanh lá */
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.renew-approve-btn:hover {
+    background-color: #45a049; /* xanh lá đậm hơn */
+    transform: scale(1.05);
+}
+
+.renew-approve-btn:active {
+    background-color: #3e8e41;
+    transform: scale(0.95);
+}
+
+/* Nút hành động */
+button.approve-btn,
+button.reject-btn,
+button.return-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 0 3px;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+button.approve-btn {
+  background-color: #28a745;
+}
+
+button.approve-btn:hover {
+  background-color: #218838;
+}
+
+button.approve-btn:disabled {
+  background-color: #4c6251;
+  cursor: not-allowed;
+}
+
+button.reject-btn {
+  background-color: #dc3545;
+}
+
+button.reject-btn:disabled {
+  background-color: #986c70;
+  cursor: not-allowed;
+}
+button.reject-btn:hover {
+  background-color: #c82333;
+}
+button.return-btn {
+    background-color: #6abad3;      /* khi click giữ */
+}
+button.return-btn:hover {
+    background-color: #218888;      /* xanh đậm hơn khi hover */
+}
+
+button.return-btn:active {
+    background-color: #1c7163;      /* khi click giữ */
+}
+
+button.return-btn:disabled {
+    background-color: #a0d5b2;      /* xám xanh khi disable */
+    cursor: not-allowed;
+}
+/* Link quay về */
+a {
+  display: inline-block;
+  margin: 0 15px;
+  text-decoration: none;
+  color: #040404;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+a:hover {
+  color: #2e7d32;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  table,
+  table thead,
+  table tbody,
+  table th,
+  table td,
+  table tr {
+    display: block;
+    width: 100%;
+  }
+  table tr {
+    margin-bottom: 15px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+  table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: calc(50% - 15px);
+    text-align: left;
+    font-weight: bold;
+    color: #555;
+  }
+}
+/* Hiển thị lỗi và thành công */
+ul[style="color:red"], p[style="color:green"] {
+  max-width: 600px;
+  margin: 0 auto 15px auto;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+ul[style="color:red"] {
+  background-color: #ffe0e0;
+  border: 1px solid #ffb3b3;
+  list-style: none;
+}
+
+p[style="color:green"] {
+  background-color: #e6ffed;
+  border: 1px solid #a3f3b3;
+}
+
+/* Form */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Label */
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Input, select, textarea */
+form input[type="text"],
+form input[type="number"],
+form input[type="file"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+/* Small text */
+form small {
+  display: block;
+  margin-top: -10px;
+  margin-bottom: 15px;
+  font-size: 12px;
+  color: #888;
+}
+
+/* Nút submit */
+form button[type="submit"] {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-right: 10px;
+  transition: background-color 0.3s ease;
+}
+
+form button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* Link quay về */
+form a {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #7e858c;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+form a:hover {
+  background-color: #5a6268;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  form {
+    padding: 15px;
+  }
+}
+
+canvas {
+  display: block;
+  min-width: 100%;
+  margin: 0 auto 40px auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+@media (max-width: 768px) {
+  h2 {
+    font-size: 22px;
+  }
+
+  a {
+    width: 90%;
+  }
+
+  canvas {
+    padding: 10px;
+  }
+}
+
+/* Đặt hai nút trên cùng một hàng, cách nhau 8px */
+.action-cell {
+    white-space: nowrap;
+}
+
+.action-cell a {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-right: 8px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    transition: background 0.3s;
+}
+
+/* Nút chỉnh sửa */
+.action-cell .edit-link {
+    background-color: #4CAF50;  /* xanh lá */
+}
+.action-cell .edit-link:hover {
+    background-color: #45a049;
+}
+
+/* Nút xóa */
+.action-cell .delete-link {
+    background-color: #e74c3c;  /* đỏ */
+}
+.action-cell .delete-link:hover {
+    background-color: #c0392b;
+}
+
+/* Khung chỉnh sửa sách */
+.edit-book-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.edit-book-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Form */
+.edit-book-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.edit-book-container label {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #555;
+}
+
+.edit-book-container input[type="text"],
+.edit-book-container input[type="number"],
+.edit-book-container select,
+.edit-book-container textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.edit-book-container button[type="submit"] {
+    padding: 10px 16px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.edit-book-container button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+.edit-book-container a.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #3498db;
+    text-decoration: none;
+}
+
+.edit-book-container a.back-link:hover {
+    text-decoration: underline;
+}
+.author-img {
+    max-width: 60px;      /* giới hạn chiều rộng tối đa */
+    max-height: 60px;     /* giới hạn chiều cao tối đa */
+    width: auto;          /* giữ nguyên tỉ lệ */
+    height: auto;
+    object-fit: cover;    /* cắt đều nếu ảnh không tỉ lệ vuông */
+    border-radius: 4px;   /* bo góc nhẹ cho đẹp */
+    display: block;       /* tránh bị lệch dòng */
+    margin: 0 auto;       /* canh giữa ô */
+}
+/* Cột chứa nút hành động */
+.actions {
+    display: flex;            /* cho 2 nút nằm trên cùng 1 hàng */
+    justify-content: center;  /* căn giữa ngang */
+    align-items: center;      /* căn giữa dọc */
+    gap: 8px;                 /* khoảng cách giữa 2 nút */
+}
+
+/* Nút sửa và xóa chung style */
+.actions a {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #fff;
+    transition: background 0.2s ease;
+}
+
+/* Nút sửa */
+.actions .btn-edit {
+    background-color: #3498db;
+}
+.actions .btn-edit:hover {
+    background-color: #2980b9;
+}
+
+/* Nút xóa */
+.actions .btn-delete {
+    background-color: #e74c3c;
+}
+.actions .btn-delete:hover {
+    background-color: #c0392b;
+}
